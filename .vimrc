@@ -1,8 +1,9 @@
-syntax on
-filetype on
-set relativenumber
-set tabstop=4
-set softtabstop=4
-set shiftwidth=4
-set autoindent
-set hlsearch
+" === Basic one-line configs are in options.vim
+source ~/.vim/options.vim
+source ~/.vim/plugins.vim
+
+set termguicolors
+colorscheme tokyonight
+
+
+

@@ -1,3 +1,12 @@
 let g:netrw_dirhistmax  =10
-let g:netrw_dirhistcnt =1
+let g:netrw_dirhistcnt =0
+let g:netrw_dirhist_0='/home/ilie/.vim'
+let g:netrw_dirhist_9='/home/ilie/UWO/3307'
+let g:netrw_dirhist_8='/home/ilie'
+let g:netrw_dirhist_7='/home/ilie/UWO'
+let g:netrw_dirhist_6='/home/ilie/UWO/3307'
+let g:netrw_dirhist_5='/usr/share/vim/vim91/doc'
+let g:netrw_dirhist_4='/home/ilie/.vim'
+let g:netrw_dirhist_3='/home/ilie'
+let g:netrw_dirhist_2='/home/ilie/.vim'
 let g:netrw_dirhist_1='/home/ilie/Advent-Of-Code-2026/day_3'
